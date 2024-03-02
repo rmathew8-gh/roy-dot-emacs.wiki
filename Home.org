@@ -1,0 +1,65 @@
+#+setupfile: ~/.org-mode-goodies/setup.org
+
+Combines mindmap and todo-list into one doc.
+
+* current: Feb/2023
+** from whiteboard
+*** modify playwright e2e tests to start server
+
+
+*** JP: fix ws around scalis
+*** JP: how to show browser in UI
+
+
+*** e2e tests: how to specify exact video path
+*** emacs: fix modeline colors
+*** check out elpaca/straight.el
+*** elasticsearch - do the vec similarity tutorial
+*** sync photos in apple and google
+*** learn linear better
+*** wooden butter dish
+*** restclient in org-mode
+*** e2e testing - code coverage (istanbul/nyc)
+*** dead code elimination: massively refactor
+** investigate core dump
+#+begin_src 
+Feb 06 15:02:57 dell kernel: journalctl[1592]: segfault at 11e ip 00007b86dd2cd945 sp
+00007ffc02ea2e90 error 4 in libsystemd-shared-255.3-1.so[7b86dd078000+288000] likely on CPU 6 (core
+2, socket 0)
+#+end_src
+#+begin_example
+axios({
+  method: "get",
+  url:
+    "https://www.googleapis.com/oauth2/v1/userinfo?access_token=" + token,
+})
+
+return axios
+  .get("https://maps.googleapis.com/maps/api/place/autocomplete/json", {
+    params: { key: process.env.NEXT_PUBLIC_GOOGLE_API, input, types },
+  })
+
+return axios
+  .get("https://maps.googleapis.com/maps/api/place/details/json", {
+    params: { key: process.env.NEXT_PUBLIC_GOOGLE_API, place_id: id },
+  })
+#+end_example
+
+
+* Jan/2023
+** try out these emacs tips
+- recentf-mode
+- savehist-mode
+- save-place-mode
+- global-auto-revert-mode
+- global-auto-revert-non-file-buffers
+** emacs todo
+#+begin_example
+- prettier-js vs json-pretty-print-ordered on save.
+- make magit do case-insensitive search: transient:magit-log-refresh:--regexp-ignore-case
+#+end_example
+
+** look into apache haystack
+- /home/roy/git-dir/AI.Machine-Learning/Apache.Haystack
+- https://haystack.deepset.ai/overview/quick-start
+
